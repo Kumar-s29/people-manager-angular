@@ -1,0 +1,26 @@
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 12px 0;
+}
+button {
+  margin-right: 8px;
+}
+.error {
+  color: #b00020;
+  margin: 8px 0;
+}

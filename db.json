@@ -1,0 +1,25 @@
+{
+  "person": [
+    {
+      "id": "1",
+      "name": "Aisha",
+      "age": 23,
+      "gender": "Female",
+      "mobile": "9876543210"
+    },
+    {
+      "id": "2",
+      "name": "Rahul",
+      "age": 27,
+      "gender": "Male",
+      "mobile": "9123456780"
+    },
+    {
+      "id": "8f08",
+      "name": "Sampath",
+      "age": 21,
+      "gender": "Male",
+      "mobile": "9550787687"
+    }
+  ]
+}

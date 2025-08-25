@@ -1,0 +1,14 @@
+.container {
+  max-width: 700px;
+  margin: 20px auto;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 12px 0;
+}
+.error {
+  color: #b00020;
+  margin: 8px 0;
+}
